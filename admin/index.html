@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <base href="/admin/">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- لوحة التحكم: ما تظهرش في محركات البحث. -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>ذاكرة مثقوبة</title>
+</head>
+<body>
+  <p id="loading" style="font: 18px sans-serif; text-align: center; margin-top: 40vh">جارٍ التحميل…</p>
+  <script>
+    addEventListener('flutter-first-frame', () => document.getElementById('loading')?.remove());
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
